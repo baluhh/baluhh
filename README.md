@@ -2,7 +2,7 @@
 
 ###
 
-<img align="right" height="200" src="https://drive.google.com/uc?export=view&id=18fUhV7s77zCDnuoPYIMa4yZZRdizU2K8"  />
+<img align="right" height="200" src="https://drive.google.com/uc?export=view&id=1GIHJuj8fPB2bVP9IGtOhUo3uiV-6q8rN"  />
 
 ###
 
