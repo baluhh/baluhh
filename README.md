@@ -27,7 +27,7 @@
 ###
 
 <div align="left">
-  <a href="https://unalomvan.hu" target="_blank">
+  <a href="https://discord.gg/XJTQXM4ERg" target="_blank">
     <img src="https://img.shields.io/static/v1?message=Discord&logo=discord&label=Unalom%20Van&color=7289da&logoColor=&labelColor=292326&style=for-the-badge" height="35" alt="discord logo"  />
   </a>
 </div>
